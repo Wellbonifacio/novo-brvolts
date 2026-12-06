@@ -1,12 +1,26 @@
-# robots.txt for https://www.brvolts.site/
-# Otimizado para Motores Tradicionais e Mecanismos de Busca com IA (GEO)
+# robots.txt — BRvolts Soluções Elétricas (Maricá, RJ)
+# Domínio canônico: https://brvolts.site/
 
 User-agent: *
 Allow: /
-Disallow: /*.bak$
-Disallow: /*.bak
 
-# Agentes de IA e Motores Generativos (ChatGPT Search, Perplexity, Gemini, Copilot, Claude)
+# Buscadores tradicionais e AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Motores de Busca Generativos e IAs (ChatGPT Search, Perplexity, Claude, Grok, Meta)
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -16,16 +30,23 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: bingbot
+User-agent: Claude-SearchBot
 Allow: /
 
-User-agent: Googlebot
+User-agent: GrokBot
 Allow: /
 
-Sitemap: https://www.brvolts.site/sitemap.xml
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Documentação estruturada para LLMs:
+# https://brvolts.site/llms.txt
+# https://brvolts.site/llms-full.txt
+
+Sitemap: https://brvolts.site/sitemap.xml

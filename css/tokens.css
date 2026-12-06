@@ -1,0 +1,232 @@
+/* ==========================================================================
+   BRVOLTS — Design Tokens (Base 100% ArtCraft + Detalhes Azul/Verde BRvolts)
+   Alternância Dark (#121316) <-> Light (#f2f1ee) interpolada via @property
+   ========================================================================== */
+
+@property --bg            { syntax: "<color>"; inherits: true; initial-value: #121316; }
+@property --bg-raised     { syntax: "<color>"; inherits: true; initial-value: #101014; }
+@property --bg-sunken     { syntax: "<color>"; inherits: true; initial-value: #060607; }
+@property --ink           { syntax: "<color>"; inherits: true; initial-value: #f2f1ee; }
+@property --ink-strong    { syntax: "<color>"; inherits: true; initial-value: #ffffff; }
+@property --muted         { syntax: "<color>"; inherits: true; initial-value: rgba(242, 241, 238, 0.68); }
+@property --faint         { syntax: "<color>"; inherits: true; initial-value: rgba(242, 241, 238, 0.58); }
+@property --line          { syntax: "<color>"; inherits: true; initial-value: rgba(242, 241, 238, 0.15); }
+@property --line-strong   { syntax: "<color>"; inherits: true; initial-value: rgba(242, 241, 238, 0.38); }
+@property --invert-bg     { syntax: "<color>"; inherits: true; initial-value: #ffffff; }
+@property --invert-fg     { syntax: "<color>"; inherits: true; initial-value: #0b0b0c; }
+@property --brv-blue      { syntax: "<color>"; inherits: true; initial-value: #2d81ff; }
+@property --brv-blue-ink  { syntax: "<color>"; inherits: true; initial-value: #74aaff; }
+@property --brv-green     { syntax: "<color>"; inherits: true; initial-value: #00c86b; }
+@property --brv-green-ink { syntax: "<color>"; inherits: true; initial-value: #3ee898; }
+@property --on-brv-green  { syntax: "<color>"; inherits: true; initial-value: #04160e; }
+@property --danger        { syntax: "<color>"; inherits: true; initial-value: #ff6259; }
+@property --cad-grid      { syntax: "<color>"; inherits: true; initial-value: rgba(242, 241, 238, 0.055); }
+@property --card-glass    { syntax: "<color>"; inherits: true; initial-value: rgba(16, 16, 20, 0.86); }
+
+:root {
+  color-scheme: dark;
+  --bg: #121316;
+  --bg-raised: #101014;
+  --bg-sunken: #060607;
+  --ink: #f2f1ee;
+  --ink-strong: #ffffff;
+  --muted: rgba(242, 241, 238, 0.68);
+  --faint: rgba(242, 241, 238, 0.58);
+  --line: rgba(242, 241, 238, 0.15);
+  --line-strong: rgba(242, 241, 238, 0.38);
+  --invert-bg: #ffffff;
+  --invert-fg: #0b0b0c;
+
+  --brv-blue: #2d81ff;
+  --brv-blue-ink: #74aaff;
+  --brv-green: #00c86b;
+  --brv-green-ink: #3ee898;
+  --on-brv-green: #04160e;
+  --danger: #ff6259;
+  --cad-grid: rgba(242, 241, 238, 0.055);
+  --card-glass: rgba(16, 16, 20, 0.86);
+  --star-gold: #f5b82e;
+
+  --font-display: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --rail-width: 56px;
+  --header-h: 56px;
+  --mobile-bar-h: 64px;
+  --radius-xs: 2px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --ease-cad: cubic-bezier(0.22, 1, 0.36, 1);
+  --theme-dur: 0.40s;
+
+  transition:
+    --bg var(--theme-dur) var(--ease-cad),
+    --bg-raised var(--theme-dur) var(--ease-cad),
+    --bg-sunken var(--theme-dur) var(--ease-cad),
+    --ink var(--theme-dur) var(--ease-cad),
+    --ink-strong var(--theme-dur) var(--ease-cad),
+    --muted var(--theme-dur) var(--ease-cad),
+    --faint var(--theme-dur) var(--ease-cad),
+    --line var(--theme-dur) var(--ease-cad),
+    --line-strong var(--theme-dur) var(--ease-cad),
+    --invert-bg var(--theme-dur) var(--ease-cad),
+    --invert-fg var(--theme-dur) var(--ease-cad),
+    --brv-blue var(--theme-dur) var(--ease-cad),
+    --brv-blue-ink var(--theme-dur) var(--ease-cad),
+    --brv-green var(--theme-dur) var(--ease-cad),
+    --brv-green-ink var(--theme-dur) var(--ease-cad),
+    --on-brv-green var(--theme-dur) var(--ease-cad),
+    --danger var(--theme-dur) var(--ease-cad),
+    --cad-grid var(--theme-dur) var(--ease-cad),
+    --card-glass var(--theme-dur) var(--ease-cad);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f2f1ee;
+  --bg-raised: #faf9f7;
+  --bg-sunken: #e9e8e4;
+  --ink: #101014;
+  --ink-strong: #000000;
+  --muted: rgba(16, 16, 20, 0.72);
+  --faint: rgba(16, 16, 20, 0.62);
+  --line: rgba(16, 16, 20, 0.14);
+  --line-strong: rgba(16, 16, 20, 0.36);
+  --invert-bg: #101014;
+  --invert-fg: #f2f1ee;
+
+  --brv-blue: #0057d9;
+  --brv-blue-ink: #0046b0;
+  --brv-green: #007a40;
+  --brv-green-ink: #006635;
+  --on-brv-green: #ffffff;
+  --danger: #d9382f;
+  --cad-grid: rgba(16, 16, 20, 0.06);
+  --card-glass: rgba(250, 249, 247, 0.92);
+}
+
+@media (min-width: 1024px) {
+  :root { --header-h: 52px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+body.is-drawer-open {
+  position: fixed;
+  left: 0;
+  right: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+img, svg, picture { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 700; letter-spacing: -0.025em; line-height: 1.08; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.skip-link { position: fixed; top: -120px; left: 14px; z-index: 100; padding: 10px 14px; background: var(--invert-bg); color: var(--invert-fg); font-family: var(--font-mono); font-size: 12px; font-weight: 700; }
+.skip-link:focus { top: 12px; }
+
+.mono-cad { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.serif-accent { font-family: var(--font-serif); font-weight: 400; font-style: italic; }
+.cta-nowrap { white-space: nowrap; }
+
+/* Botões retangulares ArtCraft */
+.btn-artcraft {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 20px;
+  text-align: center;
+  line-height: 1.3;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s var(--ease-cad), background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.btn-artcraft--primary {
+  background-color: var(--invert-bg);
+  color: var(--invert-fg);
+  border-color: var(--invert-bg);
+}
+
+.btn-artcraft--outline {
+  background-color: transparent;
+  color: var(--ink-strong);
+  border-color: var(--line-strong);
+}
+
+@media (hover: hover) {
+  .btn-artcraft--primary:hover { transform: translateY(-2px); border-color: var(--brv-blue); }
+  .btn-artcraft--outline:hover { transform: translateY(-2px); border-color: var(--brv-green); color: var(--brv-green-ink); }
+}
+
+.btn-artcraft:active,
+.btn-artcraft--primary:active,
+.btn-artcraft--outline:active {
+  transform: scale(0.98);
+}
+
+:focus-visible { outline: 2px solid var(--brv-blue); outline-offset: 2px; }
+
+/* Cruzetas CAD (+) nos cruzamentos */
+.cad-frame { position: relative; border: 1px solid var(--line); }
+.cad-crosshair { position: absolute; width: 11px; height: 11px; pointer-events: none; z-index: 4; }
+.cad-crosshair::before, .cad-crosshair::after { content: ""; position: absolute; background-color: var(--line-strong); }
+.cad-crosshair::before { top: 5px; left: 0; width: 11px; height: 1px; }
+.cad-crosshair::after  { left: 5px; top: 0; width: 1px; height: 11px; }
+.cad-crosshair--tl { top: -6px; left: -6px; }
+.cad-crosshair--tr { top: -6px; right: -6px; }
+.cad-crosshair--bl { bottom: -6px; left: -6px; }
+.cad-crosshair--br { bottom: -6px; right: -6px; }
+
+/* Reveals GPU-only (sem filter: blur) */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 0.55s var(--ease-cad), transform 0.55s var(--ease-cad);
+}
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  :root { --theme-dur: 0s; }
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .btn-artcraft { transition: none; }
+}

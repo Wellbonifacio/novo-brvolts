@@ -1,0 +1,5 @@
+http://www.brvolts.site/* https://brvolts.site/:splat 301!
+https://www.brvolts.site/* https://brvolts.site/:splat 301!
+http://brvolts.site/* https://brvolts.site/:splat 301!
+/index.html https://brvolts.site/ 301
+/index-silk.html https://brvolts.site/ 301

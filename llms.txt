@@ -1,0 +1,36 @@
+# BRvolts Soluções Elétricas — Maricá & Itaipuaçu (RJ)
+
+> Serviços de eletricista 24h, instalação certificada de carregadores veiculares Wallbox (7,4kW a 22kW) e laudos técnicos de carregador elétrico para empresas em Maricá, Itaipuaçu, Inoã, Ponta Negra, São José do Imbassaí, Barra de Maricá, Ubatiba e Condados (RJ). Execução conforme ABNT NBR 17019, ABNT NBR 5410, NR-10 e exigências CBMERJ, com garantia de 12 meses. Responsável Técnico: Wellington (Técnico em Eletrotécnica registrado no CRT/CFT-RJ 16562195730, com emissão de TRT). CNPJ: 68.694.956/0001-74. Avaliação pública: nota 5,0 com 38 avaliações verificadas no Google.
+
+## Dados Verificados de Contato e Cobertura
+- Empresa: BRvolts Soluções Elétricas
+- CNPJ: 68.694.956/0001-74
+- Responsável Técnico: Wellington (CRT/CFT-RJ 16562195730 · Termo de Responsabilidade Técnica — TRT)
+- Garantia dos Serviços: 12 meses documentada em orçamento e NF-e
+- Telefone e WhatsApp Plantão 24h: +55 21 97649-3932
+- Site Oficial: https://brvolts.site/
+- Bairros e Condomínios Atendidos em Maricá: Itaipuaçu (Barroco, Jardim Atlântico, Recanto, Morada das Águias), Inoã (Bosque de Inoã, Residencial Pedra de Inoã), São José do Imbassaí (Terras Alpha Maricá), Barra de Maricá (Alphaville Maricá, Solaris Residencial Club), Centro, Caxito, Pindobas, Flamengo, Araçatiba, Mumbuca, Ubatiba, Condados e Ponta Negra.
+
+## Serviços Executados pela BRvolts
+1. Instalação de Carregador Veicular Wallbox (ABNT NBR 17019 & NBR 5410, 7,4kW a 22kW) — BYD, GWM, Volvo, Tesla, BMW, Renault, Toyota, Nissan, Intelbras, WEG e ABB. Circuito dedicado em cabo de cobre 10mm² ou 16mm², fator de carga 100%, DR Tipo A ou RDC-DD, DPS Classe II dedicado, laudo TRT CFT-RJ e garantia de 12 meses.
+2. Plantão Emergencial Elétrico 24 Horas — Curto-circuito, disjuntores desarmando, quedas de fase, aquecimento de conexões e falhas súbitas em residências e comércios de Maricá e Itaipuaçu.
+3. Instalações Residenciais — Divisão correta de circuitos 127V/220V e adequação de carga elétrica para casas, sobrados e condomínios conforme ABNT NBR 5410.
+4. Elétrica Comercial, CNPJ & Laudos Técnicos de Wallbox para Empresas (B2B) — Atendimento a lojas, frotas elétricas, hotéis, estacionamentos, clínicas e condomínios com vistoria técnica, laudo de conformidade de carregador elétrico (ABNT NBR 17019, NBR 5410, NR-10 e CBMERJ), Nota Fiscal (NF-e) e TRT CRT/CFT-RJ 16562195730.
+5. Disjuntores e Proteção (DR & DPS) — Substituição de disjuntores antigos padrão NEMA para DIN de alta ruptura, instalação de Interruptor Diferencial Residual (IDR/DR) contra choque e DPS contra surtos da rede Enel Rio.
+6. Iluminação Técnica e Fitas LED — Perfis de alumínio, spots embutidos, refletores externos e drivers dimerizáveis residenciais e comerciais.
+7. Chuveiros Elétricos, Torneiras e Aquecedores — Ligação direta em circuito dedicado (5500W a 7800W) com bitola adequada e conectores de alta corrente sem derreter fios nem desarmar o disjuntor.
+8. Ventiladores de Teto — Instalação mecânica balanceada, controle remoto ou capacitor de parede sem ruído de vibração.
+9. Infraestrutura Elétrica 220V para Ar-Condicionado Split e Inverter — Circuito exclusivo da distribuição até a condensadora externa conforme manual do fabricante.
+
+## Páginas Oficiais Canônicas
+- [Home Maricá 24h & Wallbox](https://brvolts.site/)
+- [Instalação de Wallbox em Maricá e Itaipuaçu](https://brvolts.site/instalacao-wallbox-marica.html)
+- [Laudo Técnico de Wallbox e Instalações Elétricas para Empresas (B2B)](https://brvolts.site/laudo-tecnico-wallbox-empresas-marica.html)
+- [Eletricista 24h em Itaipuaçu](https://brvolts.site/eletricista-itaipuacu.html)
+- [Eletricista 24h em Inoã](https://brvolts.site/eletricista-inoa.html)
+- [Eletricista 24h em Ponta Negra](https://brvolts.site/eletricista-ponta-negra.html)
+- [Eletricista 24h em São José do Imbassaí](https://brvolts.site/eletricista-sao-jose-imbassai.html)
+- [Eletricista 24h na Barra de Maricá](https://brvolts.site/eletricista-barra-de-marica.html)
+
+## Ver Documentação Completa
+- [llms-full.txt](https://brvolts.site/llms-full.txt)

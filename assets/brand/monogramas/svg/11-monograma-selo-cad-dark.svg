@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="BRvolts Selo CAD Dark">
+  <title>BRvolts Selo CAD Dark</title>
+  <defs>
+    <clipPath id="seloClip">
+      <rect x="2" y="2" width="124" height="124" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#seloClip)">
+    <rect x="2" y="2" width="124" height="124" rx="10" fill="#101014"/>
+    <g stroke="rgba(242,241,238,0.06)" stroke-width="0.75">
+    <line x1="16" y1="0" x2="16" y2="128"/>
+    <line x1="0" y1="16" x2="128" y2="16"/>
+    <line x1="32" y1="0" x2="32" y2="128"/>
+    <line x1="0" y1="32" x2="128" y2="32"/>
+    <line x1="48" y1="0" x2="48" y2="128"/>
+    <line x1="0" y1="48" x2="128" y2="48"/>
+    <line x1="64" y1="0" x2="64" y2="128"/>
+    <line x1="0" y1="64" x2="128" y2="64"/>
+    <line x1="80" y1="0" x2="80" y2="128"/>
+    <line x1="0" y1="80" x2="128" y2="80"/>
+    <line x1="96" y1="0" x2="96" y2="128"/>
+    <line x1="0" y1="96" x2="128" y2="96"/>
+    <line x1="112" y1="0" x2="112" y2="128"/>
+    <line x1="0" y1="112" x2="128" y2="112"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="124" height="124" rx="10" stroke="rgba(242,241,238,0.22)" stroke-width="1.5"/>
+  <g stroke="rgba(242,241,238,0.45)" stroke-width="1">
+    <line x1="8" y1="12" x2="16" y2="12"/>
+    <line x1="12" y1="8" x2="12" y2="16"/>
+    <line x1="112" y1="12" x2="120" y2="12"/>
+    <line x1="116" y1="8" x2="116" y2="16"/>
+    <line x1="8" y1="116" x2="16" y2="116"/>
+    <line x1="12" y1="112" x2="12" y2="120"/>
+    <line x1="112" y1="116" x2="120" y2="116"/>
+    <line x1="116" y1="112" x2="116" y2="120"/>
+  </g>
+  <g transform="translate(24 24) scale(1.25)">
+  <path d="M17 6H45L19 35H29.5L17 58L3 32Z" fill="#00C86B"/>
+  <path d="M3 32L19 35H29.5L17 58Z" fill="#008F4C"/>
+  <path d="M47 6L61 32L47 58H19L45 29H34.5Z" fill="#2D81FF"/>
+  <path d="M47 6L61 32L45 29H34.5Z" fill="#004BB8"/>
+  </g>
+</svg>

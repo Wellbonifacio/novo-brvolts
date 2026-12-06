@@ -1,0 +1,123 @@
+/* ==========================================================================
+   BRVOLTS — Estilos das Páginas Pilar Wallbox, B2B e Distritais (ArtCraft CAD)
+   ========================================================================== */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.breadcrumb a:hover { color: var(--brv-green-ink); text-decoration: underline; }
+
+.local-hero {
+  padding: clamp(32px, 5vw, 60px) clamp(16px, 3.6vw, 44px);
+  border-bottom: 1px solid var(--line);
+  background: radial-gradient(circle at 80% 25%, rgba(45, 129, 255, 0.08), transparent 52%);
+}
+
+.local-hero-inner {
+  max-width: 1296px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.local-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.local-h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.4vw, 3.45rem);
+  line-height: 1.05;
+  color: var(--ink-strong);
+  margin: 12px 0;
+}
+
+.eta-card {
+  border: 1px solid var(--line-strong);
+  background: var(--bg-raised);
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+.eta-photo { aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--line); }
+.eta-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.eta-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.44fr) minmax(0, 1fr);
+  gap: 8px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.eta-row span { font-size: 0.84rem; color: var(--muted); }
+.eta-row strong { font-family: var(--font-mono); font-size: 0.82rem; color: var(--brv-green-ink); text-align: right; }
+
+.howto-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.howto-step { border: 1px solid var(--line); background: var(--bg-raised); padding: 16px; display: grid; gap: 8px; align-content: start; }
+.howto-step__num { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--brv-blue-ink); }
+
+.spec-matrix {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.spec-matrix__cell {
+  border: 1px solid var(--line);
+  background: var(--bg-raised);
+  padding: 16px;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.spec-matrix__tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--brv-green-ink);
+  text-transform: uppercase;
+}
+.spec-matrix__cell h3 { font-size: 1.04rem; color: var(--ink-strong); }
+.spec-matrix__cell p { font-size: 0.86rem; color: var(--muted); }
+
+.local-matrix { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.local-card { border: 1px solid var(--line); background: var(--bg-raised); padding: 18px; display: grid; gap: 8px; align-content: start; }
+
+.local-links-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.local-link-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 13px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-raised);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.local-link-pill:hover, .local-link-pill[aria-current="page"] {
+  background: var(--invert-bg);
+  color: var(--invert-fg);
+}
+
+@media (max-width: 1080px) {
+  .howto-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spec-matrix { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) { .local-hero-grid, .local-matrix, .howto-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .spec-matrix { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .eta-row { grid-template-columns: 1fr; } .eta-row strong { text-align: left; } }
+
+@media (min-width: 1024px) {
+  .local-hero { padding: 34px clamp(16px, 3.6vw, 44px); }
+  .local-h1 { font-size: clamp(1.9rem, 3.6vw, 3rem); margin: 10px 0; }
+  .howto-step, .spec-matrix__cell, .local-card { padding: 14px; gap: 6px; }
+}

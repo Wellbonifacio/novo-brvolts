@@ -1,0 +1,22 @@
+{
+  "name": "BRvolts Soluções Elétricas — Maricá & Itaipuaçu",
+  "short_name": "BRvolts",
+  "description": "Eletricista 24h e Instalador de Wallbox ABNT NBR 17019 em Maricá, Itaipuaçu, Inoã, Ponta Negra, São José do Imbassaí e Barra de Maricá.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#121316",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/assets/brand/monogram-brvolts.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/brvolts_badge.ico",
+      "sizes": "64x64 32x32 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
