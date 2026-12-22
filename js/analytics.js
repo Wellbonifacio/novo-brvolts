@@ -5,19 +5,29 @@
   "use strict";
 
   var ADS_ID = "AW-956392539";
-  var CONVERSION_SEND_TO = "AW-956392539/lsGZCIG99cMcENvIhcgD";
+  // Ação 1: Visualização de página (1) — dispara automaticamente ao carregar a página
+  var PAGEVIEW_CONVERSION_SEND_TO = "AW-956392539/syY2CO2eutIdENvIhcgD";
+  // Ação 2: Lead / Contato — dispara nos cliques de WhatsApp, Telefone e envio de Formulário
+  var LEAD_CONVERSION_SEND_TO = "AW-956392539/lsGZCIG99cMcENvIhcgD";
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
+
   gtag("js", new Date());
   gtag("config", ADS_ID);
+  // Dispara a conversão de visualização de página imediatamente na fila do dataLayer
+  gtag("event", "conversion", { send_to: PAGEVIEW_CONVERSION_SEND_TO });
 
-  if (location.protocol === "http:" || location.protocol === "https:") {
+  // Fallback caso alguma página futura não tenha o <script async src="...gtag/js"> no <head>
+  if (
+    (location.protocol === "http:" || location.protocol === "https:") &&
+    !document.querySelector('script[src*="googletagmanager.com/gtag/js"]')
+  ) {
     var s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + ADS_ID;
-    document.head.appendChild(s);
+    (document.head || document.documentElement).appendChild(s);
   }
 
   function trackEvent(eventName, params) {
@@ -34,13 +44,16 @@
 
   function trackConversion(channel) {
     trackEvent("brvolts_conversion", { channel: channel });
-    try { gtag("event", "conversion", { send_to: CONVERSION_SEND_TO }); } catch (_) {}
+    try {
+      gtag("event", "conversion", { send_to: LEAD_CONVERSION_SEND_TO });
+    } catch (_) {}
   }
 
   window.BRvoltsAnalytics = { trackEvent: trackEvent, trackConversion: trackConversion };
 
   document.addEventListener("click", function (ev) {
-    var link = ev.target.closest("a");
+    var target = ev.target && ev.target.closest ? ev.target : null;
+    var link = target ? target.closest("a") : null;
     if (!link) return;
     var href = link.getAttribute("href") || "";
     var source = link.dataset.track || "link_geral";
