@@ -49,6 +49,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
   <script defer src="js/artcraft-motion.js"></script>
+  <script defer src="js/brvolts-signature-motion.js"></script>
   <script defer src="js/calculator.js"></script>
   <script defer src="js/app.js"></script>
 
@@ -646,9 +647,12 @@
           <span>ELETRICISTA 24H EM MARICÁ &amp; ITAIPUAÇU · RJ</span>
         </div>
 
-        <div class="brv-hero__lockup">
-          <img src="assets/brand/monogram-brvolts.svg" alt="Monograma BRvolts Soluções Elétricas" class="brv-hero__lockup-icon" width="70" height="70">
-          <div class="brv-hero__wordmark" aria-hidden="true"><span class="wm-br">BR</span><span class="wm-volts">VOLTS</span></div>
+        <div class="brv-hero__signature-wrap" id="brv-hero-signature-wrap">
+          <canvas id="brv-hero-signature-canvas" class="brv-hero__signature-canvas" width="560" height="148" role="img" aria-label="BRvolts Soluções Elétricas — Assinatura animada"></canvas>
+          <div class="brv-hero__lockup brv-hero__lockup-fallback">
+            <img src="assets/brand/monogram-brvolts.svg" alt="Monograma BRvolts Soluções Elétricas" class="brv-hero__lockup-icon" width="70" height="70">
+            <div class="brv-hero__wordmark" aria-hidden="true"><span class="wm-br">BR</span><span class="wm-volts">VOLTS</span></div>
+          </div>
         </div>
 
         <h1 id="hero-title" class="brv-hero__h2">Eletricista em Maricá 24 horas, <em>instalação certificada de Wallbox</em> e Laudos Técnicos</h1>
